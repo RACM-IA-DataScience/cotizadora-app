@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — CotizaObra AI: Cotización de Obra con Gemini" width="100%" />
+</p>
+
 # 🏗️ CotizaObra (Cotizadora App) — Motor de Cotización en Tiempo Real con Google Gemini
 
 ![React](https://img.shields.io/badge/React_18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
